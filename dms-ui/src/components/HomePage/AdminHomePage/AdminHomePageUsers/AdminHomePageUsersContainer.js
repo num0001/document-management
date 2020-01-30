@@ -50,7 +50,7 @@ class AdminHomePageUsersContainer extends React.Component {
             <tr>
               <th scope="col">#</th>
               <th scope="col">Name</th>
-              <th scope="col">Surename</th>
+              <th scope="col">Surname</th>
               <th scope="col">Username</th>
               <th scope="col">Comment</th>
               <th scope="col">Actions</th>
