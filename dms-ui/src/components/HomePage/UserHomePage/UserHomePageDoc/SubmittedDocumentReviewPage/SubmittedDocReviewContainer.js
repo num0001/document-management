@@ -50,6 +50,7 @@ class SubmittedDocReviewContainer extends React.Component {
         status={this.state.document.status}
         documentReceiver={this.state.document.documentReceiver}
         rejectionReason={this.state.document.rejectionReason}
+        onHide={this.props.onHide}
       />
     );
   }
